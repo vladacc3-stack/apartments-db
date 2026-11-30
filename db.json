@@ -1456,6 +1456,19 @@
       "comment": "",
       "startDate": "2026-11-20",
       "endDate": "2027-11-20"
+    },
+    {
+      "id": "book_1796045622970",
+      "aptId": "apt_1786299077380",
+      "manager": "Стася",
+      "guest": "Катя ",
+      "phone": "+359898564616",
+      "price": "380",
+      "periodType": "За весь период",
+      "commission": "30",
+      "comment": "",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-04"
     }
   ]
 }
