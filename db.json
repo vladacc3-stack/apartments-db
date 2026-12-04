@@ -1482,6 +1482,19 @@
       "comment": "",
       "startDate": "2026-12-07",
       "endDate": "2027-01-07"
+    },
+    {
+      "id": "book_1796386356186",
+      "aptId": "apt_1786376353484",
+      "manager": "Стася",
+      "guest": "Егор",
+      "phone": "+ 380 63 263 1477",
+      "price": "380",
+      "periodType": "За весь период",
+      "commission": "30",
+      "comment": "",
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-07"
     }
   ]
 }
