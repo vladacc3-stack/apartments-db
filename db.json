@@ -1460,6 +1460,19 @@
       "comment": "",
       "startDate": "2026-12-07",
       "endDate": "2027-01-07"
+    },
+    {
+      "id": "book_1797961574196",
+      "aptId": "apt_1786363440428",
+      "manager": "Стася",
+      "guest": "Влад",
+      "phone": "+380 66 331 8088 ",
+      "price": "300",
+      "periodType": "За месяц",
+      "commission": "30",
+      "comment": "",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-21"
     }
   ]
 }
